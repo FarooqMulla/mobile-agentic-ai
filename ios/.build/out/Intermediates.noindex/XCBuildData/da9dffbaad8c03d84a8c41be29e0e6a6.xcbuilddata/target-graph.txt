@@ -1,0 +1,11 @@
+Target dependency graph (4 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'MobileAgenticAITests-product' in project 'MobileAgenticAI'
+➜ Dependency on target 'MobileAgenticAITests-product' in project 'MobileAgenticAI' via transitive dependency through 'MobileAgenticAITests-test-runner'
+➜ Explicit dependency on target 'MobileAgenticAI-product' in project 'MobileAgenticAI'
+➜ Explicit dependency on target 'MobileAgenticAI' in project 'MobileAgenticAI'
+Target 'MobileAgenticAI-product' in project 'MobileAgenticAI'
+➜ Explicit dependency on target 'MobileAgenticAI' in project 'MobileAgenticAI'
+Target 'MobileAgenticAITests-product' in project 'MobileAgenticAI'
+➜ Explicit dependency on target 'MobileAgenticAI' in project 'MobileAgenticAI'
+Target 'MobileAgenticAI' in project 'MobileAgenticAI' (no dependencies)

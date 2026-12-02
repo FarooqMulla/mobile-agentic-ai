@@ -1,0 +1,59 @@
+{
+  "" : {
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MobileAgenticAI-primary.dia",
+    "emit-module-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MobileAgenticAI-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MobileAgenticAI-primary-emit-module.dia",
+    "pch" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MobileAgenticAI-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MobileAgenticAI-primary.swiftdeps"
+  },
+  "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/Sources/MobileAgenticAI/AgenticInterventionAndWaveRunner.swift" : {
+    "const-values" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticInterventionAndWaveRunner.swiftconstvalues",
+    "dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticInterventionAndWaveRunner.d",
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticInterventionAndWaveRunner.dia",
+    "index-unit-output-path" : "/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticInterventionAndWaveRunner.o",
+    "llvm-bc" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticInterventionAndWaveRunner.bc",
+    "object" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticInterventionAndWaveRunner.o",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticInterventionAndWaveRunner.swiftdeps",
+    "swiftmodule" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticInterventionAndWaveRunner~partial.swiftmodule"
+  },
+  "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/Sources/MobileAgenticAI/AgenticModels.swift" : {
+    "const-values" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticModels.swiftconstvalues",
+    "dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticModels.d",
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticModels.dia",
+    "index-unit-output-path" : "/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticModels.o",
+    "llvm-bc" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticModels.bc",
+    "object" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticModels.o",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticModels.swiftdeps",
+    "swiftmodule" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/AgenticModels~partial.swiftmodule"
+  },
+  "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/Sources/MobileAgenticAI/MultiAgentSupervisor.swift" : {
+    "const-values" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MultiAgentSupervisor.swiftconstvalues",
+    "dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MultiAgentSupervisor.d",
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MultiAgentSupervisor.dia",
+    "index-unit-output-path" : "/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MultiAgentSupervisor.o",
+    "llvm-bc" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MultiAgentSupervisor.bc",
+    "object" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MultiAgentSupervisor.o",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MultiAgentSupervisor.swiftdeps",
+    "swiftmodule" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/MultiAgentSupervisor~partial.swiftmodule"
+  },
+  "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/Sources/MobileAgenticAI/OnScreenAndBackgroundProgressUI.swift" : {
+    "const-values" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/OnScreenAndBackgroundProgressUI.swiftconstvalues",
+    "dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/OnScreenAndBackgroundProgressUI.d",
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/OnScreenAndBackgroundProgressUI.dia",
+    "index-unit-output-path" : "/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/OnScreenAndBackgroundProgressUI.o",
+    "llvm-bc" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/OnScreenAndBackgroundProgressUI.bc",
+    "object" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/OnScreenAndBackgroundProgressUI.o",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/OnScreenAndBackgroundProgressUI.swiftdeps",
+    "swiftmodule" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/OnScreenAndBackgroundProgressUI~partial.swiftmodule"
+  },
+  "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/Sources/MobileAgenticAI/UnifiedFiveLayerAgenticRuntime.swift" : {
+    "const-values" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/UnifiedFiveLayerAgenticRuntime.swiftconstvalues",
+    "dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/UnifiedFiveLayerAgenticRuntime.d",
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/UnifiedFiveLayerAgenticRuntime.dia",
+    "index-unit-output-path" : "/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/UnifiedFiveLayerAgenticRuntime.o",
+    "llvm-bc" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/UnifiedFiveLayerAgenticRuntime.bc",
+    "object" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/UnifiedFiveLayerAgenticRuntime.o",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/UnifiedFiveLayerAgenticRuntime.swiftdeps",
+    "swiftmodule" : "/Users/farooqmulla/workspace/personal/mobile-agentic-ai/ios/.build/out/Intermediates.noindex/MobileAgenticAI.build/Debug/MobileAgenticAI-t.build/Objects-normal/arm64/UnifiedFiveLayerAgenticRuntime~partial.swiftmodule"
+  }
+}
