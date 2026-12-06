@@ -1,7 +1,13 @@
 # MobileAgenticAI (`mobile-agentic-ai`)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Swift 6](https://img.shields.io/badge/Swift-6-orange.svg) ![Kotlin 2.0](https://img.shields.io/badge/Kotlin-2.0-purple.svg) ![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-lightgrey.svg)
+
 > **Flagship Agentic AI + Live On-Screen & Background Progress SDK for iOS (Swift 6 / SwiftUI) & Android (Kotlin / Jetpack Compose):**  
 > Orchestrates autonomous **Multi-Agent Teams (`Supervisor`, `Planner`, `Researcher`, `Executor`, `Verifier/Critic`)** with self-reflection and dynamic replanning while projecting **real-time progress on-screen** (Floating Background Pill, Multi-Segment Progress Sheet, SwiftUI `AgenticBackgroundProgressBannerView`) and **on system background surfaces** (iOS Dynamic Island + Lock Screen Live Activities / Android 16 `LiveUpdates` + Status Bar Ongoing Chip) whenever the agent continues running in the background.
+
+> **Status: reference implementation (v0.1.0).** The core logic is plain Swift (Foundation) and plain Kotlin (JVM) with unit tests. Platform integrations such as Dynamic Island and Live Activities, Android 16 LiveUpdates, on-device and cloud model calls, and biometric prompts are modeled as types and simulated in the tests; your app connects them to the real system APIs.
+>
+> **Free and open source:** released under the [MIT License](LICENSE), so you can use it in personal and commercial apps.
 
 ---
 
@@ -133,6 +139,39 @@ sequenceDiagram
 
 ---
 
+## Installation
+
+### iOS (Swift Package Manager)
+
+In Xcode, choose **File > Add Package Dependencies** and enter `https://github.com/FarooqMulla/mobile-agentic-ai.git`, or add it to `Package.swift`:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/FarooqMulla/mobile-agentic-ai.git", branch: "main")
+],
+targets: [
+    .target(name: "YourApp", dependencies: [
+        .product(name: "MobileAgenticAI", package: "mobile-agentic-ai")
+    ])
+]
+```
+
+### Android (Gradle)
+
+The Kotlin module is a plain JVM library, so any Android or Kotlin project can use it. Until it is published to a Maven repository, clone this repo next to your project and include it as a composite build:
+
+```kotlin
+// settings.gradle.kts
+includeBuild("../mobile-agentic-ai/android")
+
+// app/build.gradle.kts
+dependencies {
+    implementation("dev.mobileagents:mobile-agentic-ai:0.1.0")
+}
+```
+
+---
+
 ## Quick Start & Code Examples (iOS Swift 6 & Android Kotlin 2.0)
 
 ### iOS (Swift 6) — Running the Unified 5-Layer Agentic AI Runtime
@@ -190,6 +229,8 @@ println(report.finalHUDFrame)
 ```text
 mobile-agentic-ai/
 ├── README.md
+├── Package.swift                                    # Swift Package Manager manifest (sources live in ios/)
+├── .gitignore
 ├── validate.sh
 ├── assets/
 │   ├── walkthrough.mp4                              # 1280x720 H.264 5-stage animated video walkthrough
@@ -233,4 +274,8 @@ mobile-agentic-ai/
 
 ## License
 
-MIT
+This project is free and open source under the [MIT License](LICENSE). You may use, copy, modify, merge, publish, distribute, sublicense and sell copies of the software, including in commercial apps, as long as the copyright notice and license text are kept. The software is provided "as is", without warranty of any kind.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./validate.sh` before opening a pull request so both the Swift and Kotlin test suites pass.
