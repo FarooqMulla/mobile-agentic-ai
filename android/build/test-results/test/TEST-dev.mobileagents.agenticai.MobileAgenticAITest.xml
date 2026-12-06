@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="dev.mobileagents.agenticai.MobileAgenticAITest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-01T20:28:52.943Z" hostname="Farooqs-MS-MacBook-Pro.local" time="0.053">
-  <properties/>
-  <testcase name="computesParallelWavesAndUserSteering()" classname="dev.mobileagents.agenticai.MobileAgenticAITest" time="0.019"/>
-  <testcase name="executesFullAgenticLoopWithBackgroundAndOnScreenProgress()" classname="dev.mobileagents.agenticai.MobileAgenticAITest" time="0.018"/>
-  <testcase name="executesUnifiedFiveLayerAgenticStackEndToEnd()" classname="dev.mobileagents.agenticai.MobileAgenticAITest" time="0.016"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

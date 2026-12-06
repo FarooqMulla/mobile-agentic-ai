@@ -1,4 +1,0 @@
-module MobileAgenticAI {
-header "MobileAgenticAI-Swift.h"
-export *
-}
